@@ -2,19 +2,19 @@
 
 **Windows 桌面上的整合設計環境**：2D CAD、3D 零件與組合件、CAM、電路圖與 PCB、空油壓、鋼構、光學、電機等工具，都在同一個視窗裡。
 
-> 🧪 **目前是公開測試版 1.0.0 Beta 1**，免費使用到 **2027 年 12 月 31 日**。安裝好就能用，不需要註冊或輸入序號。
+> 🧪 **目前是公開測試版 1.0.0 Beta 2**，免費使用到 **2027 年 12 月 31 日**。安裝好就能用，不需要註冊或輸入序號。
 
 <!-- 截圖：把主畫面截圖放在 docs/screenshot.png 後取消下一行的註解 -->
 <!-- ![VisualWorkEdit 主畫面](docs/screenshot.png) -->
 
 ## 下載
 
-到 [Releases](../../releases) 下載最新的安裝檔 `VisualWorkEdit-1.0.0-Beta1-x64-Setup.exe`。
+到 [Releases](../../releases) 下載最新版本的安裝檔 (檔名格式為 `VisualWorkEdit-<版本>-x64-Setup.exe`，例如 `VisualWorkEdit-1.0.0-Beta2-x64-Setup.exe`)。
 
 下載後建議先核對 SHA-256 雜湊，確認檔案完整、沒被改過。雜湊值寫在每一版的版本說明裡。PowerShell 指令：
 
 ```powershell
-Get-FileHash .\VisualWorkEdit-1.0.0-Beta1-x64-Setup.exe -Algorithm SHA256
+Get-FileHash .\VisualWorkEdit-*-x64-Setup.exe -Algorithm SHA256
 ```
 
 ## 系統需求
@@ -37,8 +37,15 @@ Get-FileHash .\VisualWorkEdit-1.0.0-Beta1-x64-Setup.exe -Algorithm SHA256
 ## 安裝與使用
 
 1. 執行安裝程式，照畫面步驟完成安裝。
-2. 安裝程式還沒有數位簽章，Windows 可能出現「Windows 已保護您的電腦」。按「其他資訊」→「仍要執行」即可。
+2. 安裝程式還沒有 Windows 程式碼簽章 (Authenticode)，Windows 可能出現「Windows 已保護您的電腦」。按「其他資訊」→「仍要執行」即可。請只從本頁的 Releases 下載，並核對 SHA-256。
 3. 開啟 VisualWorkEdit 就能直接使用。
+
+## 更新
+
+- 從 Beta 2 起，程式會每天檢查一次 GitHub 上有沒有新版本 (可在「更新設定」關閉)，也可從「檔案」選單或分頁列的「更新」按鈕手動檢查。
+- 下載與安裝前都會先詢問。下載的更新會用程式內建的公鑰驗證發行時附上的簽章檔 (`vwe-update.json.sig`)，驗證不過就不會安裝。這是更新檔的簽章，和上面的 Windows 程式碼簽章是兩回事。
+- 檢查更新時 GitHub 會看到您的 IP 位址，程式不會傳送其他資料。
+- Beta 1 沒有自動更新，請手動下載安裝新版。
 
 ## 測試期與正式版
 
@@ -60,4 +67,4 @@ Get-FileHash .\VisualWorkEdit-1.0.0-Beta1-x64-Setup.exe -Algorithm SHA256
 
 ---
 
-作者：廖元佑　｜　© 2025–2026 悠喜工作室
+作者：廖元佑　｜　© 2025–2027 悠喜工作室
