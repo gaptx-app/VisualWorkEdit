@@ -4,8 +4,15 @@
 
 > 🧪 **目前是公開測試版 1.0.0 Beta 2**，免費使用到 **2027 年 12 月 31 日**。安裝好就能用，不需要註冊或輸入序號。
 
-<!-- 截圖：把主畫面截圖放在 docs/screenshot.png 後取消下一行的註解 -->
-<!-- ![VisualWorkEdit 主畫面](docs/screenshot.png) -->
+## 畫面截圖
+
+| 室內設計：2D 平面 (自動面積表、家具清單) | 室內設計：3D |
+|---|---|
+| ![室內設計 2D 平面](docs/screenshots/interior-2d-window.png) | ![室內設計 3D](docs/screenshots/interior-3d.png) |
+| **電路圖** (階層式子圖頁) | **PCB 布局** |
+| ![電路圖](docs/screenshots/schematic-window.png) | ![PCB 布局](docs/screenshots/pcb-layout-window.png) |
+| **PCB 3D** | **光學設計：反射式望遠鏡光路** |
+| ![PCB 3D](docs/screenshots/pcb-3d.png) | ![反射式望遠鏡光路](docs/screenshots/optics-telescope-3d.png) |
 
 ## 下載
 
